@@ -1,0 +1,24 @@
+{
+  "validLogin": {
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "invalidLogin": {
+    "username": "invalid_user",
+    "password": "wrong_password"
+  },
+  "noPasswordLogin": {
+    "username": "standard_user",
+    "password": ""
+  },
+  "cartProducts": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bolt T-Shirt",
+    "Sauce Labs Onesie"
+  ],
+  "removeProduct": "Sauce Labs Bolt T-Shirt",
+  "logoutTestProducts": [
+    "Sauce Labs Backpack",
+    "Sauce Labs Bike Light"
+  ]
+}
